@@ -1,0 +1,14 @@
+C:\Users\floti\Desktop\fungus\fungus\bin\Debug\net8.0\fungus.exe
+C:\Users\floti\Desktop\fungus\fungus\bin\Debug\net8.0\fungus.deps.json
+C:\Users\floti\Desktop\fungus\fungus\bin\Debug\net8.0\fungus.runtimeconfig.json
+C:\Users\floti\Desktop\fungus\fungus\bin\Debug\net8.0\fungus.dll
+C:\Users\floti\Desktop\fungus\fungus\bin\Debug\net8.0\fungus.pdb
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.AssemblyInfoInputs.cache
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.AssemblyInfo.cs
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.csproj.CoreCompileInputs.cache
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.dll
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\refint\fungus.dll
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.pdb
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\fungus.genruntimeconfig.cache
+C:\Users\floti\Desktop\fungus\fungus\obj\Debug\net8.0\ref\fungus.dll
